@@ -206,9 +206,7 @@ Maps function `fn` to every element of the array.
 The `element` parameter represents the array element in iteration.
 
 ```swift
-Enum.map([1, 2, 3], fn x
-  x * x
-end) // [1, 4, 9]
+Enum.map([1, 2, 3], (x) -> x * x) // [1, 4, 9]
 ```
 
 **Enum.reduce(Array|String, start Any, fn Function(element, accumulator)) -> Any**  
@@ -216,9 +214,7 @@ Maps function `fn` to every element of the array, accumulating the `start` value
 `element` is the array element in iteration and `accumulator` the accumulated value.
 
 ```swift
-Enum.reduce([1, 2, 3], 0, fn x, acc
-  x + acc
-end) // 6
+Enum.reduce([1, 2, 3], 0, (x, acc) -> x + acc) // 6
 ```
 
 **Enum.filter(Array|String, fn Function(element)) -> Array**  
@@ -226,9 +222,7 @@ Keeps every element of the array for which the function `fn` returns true.
 `element` is the array element in iteration.
 
 ```swift
-Enum.filter(1..10, fn x
-  x % 2 == 1
-end) // [1, 3, 5, 7, 9]
+Enum.filter(1..10, (x) -> x % 2 == 1) // [1, 3, 5, 7, 9]
 ```
 
 **Enum.find(Array|String, fn Function(element)) -> Any**  
@@ -237,9 +231,7 @@ This is a shortcut to running: Enum.first(Enum.filter(...))
 `element` is the array element in iteration.
 
 ```swift
-Enum.find("abac", fn x
-  x == "b"
-end) // "b"
+Enum.find("abac", (x) -> x == "b") // "b"
 ```
 
 # Dict
