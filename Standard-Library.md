@@ -249,19 +249,19 @@ Checks if the dictionary is empty.
 Inserts a key `key` with value `value` into the dictionary.
 
 ```swift
-Dict.insert(["name": "John", "age": 40], "married", false)
+Dict.insert(["name" => "John", "age" => 40], "married", false)
 ```
 
 **Dict.update(Dictionary, key String, value Any) -> Dictionary**  
 Update a key `key` with value `value` on the dictionary.
 
 ```swift
-Dict.update(["name": "John", "age": 40], "name", "Ben")
+Dict.update(["name" => "John", "age" => 40], "name", "Ben")
 ```
 
 **Dict.delete(Dictionary, key String) -> Dictionary**  
 Deletes the key `key` from the dictionary.
 
 ```swift
-Dict.delete(["name": "John", "age": 40], "age")
+Dict.delete(["name" => "John", "age" => 40], "age")
 ```
