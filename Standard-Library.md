@@ -1,45 +1,15 @@
-# IO
-
-**IO.write(Any)**  
-Writes a value to the standard output.
-
-**IO.puts(Any)**  
-Writes a value to the standard output in a newline.
-
-***
-
-# Math
-
-**Math.pi() -> Float**  
-Returns the constant pi.
-
-**Math.ceil(Float) -> Integer**  
-Rounds the number to the closest high integer.
-
-**Math.floor(Float) -> Integer**  
-Rounds the number to the closest low integer.
-
-**Math.max(Float|Integer, Float|Integer) -> Float|Integer**  
-Returns the biggest of the two numbers.
-
-**Math.min(Float|Integer, Float|Integer) -> Float|Integer**  
-Returns the smallest of the two numbers.
-
-**Math.random(min Integer, max Integer) -> Integer**  
-Generates a pseudorandom number between `min` and `max`.  
-Not a cryptographically pseudorandom number. 
-
-***
-
 # Type
 
 **Type.of(Any) -> String**  
 Returns the type as string of the value.
 
+**Type.isNumber?(Any) -> Bool**  
+Checks if the type is an Int or Float.
+
 **Type.toString(Any) -> String**  
 Tries to convert the value to string.
 
-**Type.toInt(Any) -> Integer**  
+**Type.toInt(Any) -> Int**  
 Tries to convert the value to integer
 
 **Type.toFloat(Any) -> Float**  
@@ -50,14 +20,42 @@ Tries to convert the value to a single element array.
 
 ***
 
+# Math
+
+**Math.pi -> Float**  
+Returns the constant pi.
+
+**Math.e -> Float**  
+Returns the constant e.
+
+**Math.ceil(Float) -> Int**  
+Rounds the number to the closest high integer.
+
+**Math.floor(Float) -> Int**  
+Rounds the number to the closest low integer.
+
+**Math.max(Float|Int, Float|Int) -> Float|Int**  
+Returns the biggest of the two numbers.
+
+**Math.min(Float|Int, Float|Int) -> Float|Int**  
+Returns the smallest of the two numbers.
+
+**Math.random(min Int, max Int) -> Int**  
+Generates a pseudorandom number between `min` and `max`.  
+Not a cryptographically pseudorandom number. 
+
+**Math.abs(Float|Int) -> Float|Int**  
+Returns the absolute value of the number.
+
+**Math.pow(Float|Int, exponent Float|Int) -> Float|Int**  
+Returns the exponentiation of the number with exponent.
+
+***
+
 # String
 
 **String.count(String) -> Integer**  
 Returns the number of UTF-8 codepoints in the string.
-
-**String.countBytes(String) -> Integer**  
-Returns the number of bytes in the string.  
-When the string contains multibyte UTF-8 characters, it will report a larger number than String.count
 
 **String.lower(String) -> String**  
 Converts all the characters of the string to lowercase.
